@@ -1,36 +1,34 @@
-// Replace only with verified personal details. Example content is not a claim of achievement.
+// Profile data: user-supplied academic details and documented course completions.
 export const student = {
   name: 'Tarun S', initials: 'TS',
   degree: 'B.Tech', specialization: 'Artificial Intelligence and Data Science (AI & DS)',
   college: 'Vel Tech High Tech Engineering College',
   tagline: 'Exploring artificial intelligence, data science and software development.',
-  location: '', email: '', portrait: '', resume: '', github: '', linkedin: '',
-  // Set false only when all sample content has been replaced and verified.
-  demo: true,
+  location: '', email: '', portrait: '/images/tarun-portrait.webp', resume: '',
+  github: 'https://github.com/Tarun-S8905', linkedin: '',
+  demo: false,
 };
-export const about = {intro:'I am pursuing B.Tech in Artificial Intelligence and Data Science. This portfolio is a starter for my learning journey, projects and achievements.',cards:[
-  {title:'Artificial intelligence',body:'Example interest: exploring machine learning and intelligent applications.'},
-  {title:'Data science',body:'Example interest: understanding data, visualizing patterns and building models.'},
-  {title:'Software development',body:'Example interest: creating practical and accessible applications.'},
+export const about = {intro:'I am a B.Tech Artificial Intelligence and Data Science student at Vel Tech High Tech Engineering College, currently in my fifth semester. My coursework and training span programming, machine learning, data analytics and web development.',cards:[
+  {title:'Artificial intelligence',body:'Completed courses in machine learning, NLP, retrieval-augmented generation and Azure machine learning fundamentals.'},
+  {title:'Data science',body:'Completed training in AI data engineering, business intelligence, statistics, R programming and data analytics.'},
+  {title:'Software development',body:'Completed NPTEL Programming in Java and Python courses, data structures courses and responsive web development training.'},
 ]};
-export const academics = [{label:'CGPA',value:'—'},{label:'Current semester',value:'—'},{label:'Expected graduation',value:'—'},{label:'Class XII percentage',value:'—'},{label:'Class X percentage',value:'—'}];
+export const academics = [{label:'CGPA',value:'7.12 / 10'},{label:'Current semester',value:'5'},{label:'Expected graduation',value:'2028'}];
+// These are subjects covered by the supplied certificates, not proficiency ratings.
 export const skills = [
-  ...['Python','SQL','JavaScript'].map(name=>({name,group:'Languages'})),
-  ...['Pandas','NumPy','Scikit-learn','Matplotlib'].map(name=>({name,group:'AI and data science'})),
-  ...['HTML','CSS','React','Git'].map(name=>({name,group:'Web and tools'})),
+  ...['Python','Java','C++','C','R','JavaScript'].map(name=>({name,group:'Programming & DSA'})),
+  ...['Machine Learning','NLP','NLTK','Retrieval-Augmented Generation','Azure ML','Ensemble Learning'].map(name=>({name,group:'Artificial Intelligence'})),
+  ...['Data Engineering','Business Intelligence','Statistics','Data Analytics'].map(name=>({name,group:'Data Science'})),
+  ...['HTML5','CSS3','Responsive Web Design','Node.js'].map(name=>({name,group:'Web Development'})),
+  ...['Blockchain','Hyperledger Fabric'].map(name=>({name,group:'Blockchain'})),
 ];
-export const projects = [
-  {title:'Student Performance Analytics',tag:'Data Science',body:'Example project: explore a sample academic dataset and visualize performance trends.',stack:['Python','Pandas','Matplotlib'],github:''},
-  {title:'Smart Study Planner',tag:'AI · Productivity',body:'Example project: a study scheduling interface that organizes topics and deadlines.',stack:['React','TypeScript'],github:''},
-  {title:'Image Classification Demo',tag:'Machine Learning',body:'Example project: train and evaluate a small image classifier on a public dataset.',stack:['Python','Scikit-learn'],github:''},
-  {title:'Data Insights Dashboard',tag:'Data Visualization',body:'Example project: interactive charts for exploring a public dataset.',stack:['Python','SQL','Charts'],github:''},
-];
+export const projects: {title:string;tag:string;body:string;stack:string[];github:string}[] = [];
 const certUrl = (file: string) => `/certificates/${encodeURIComponent(file)}`;
 const previewUrl = (file: string) => `/certificates/previews/${encodeURIComponent(file)}`;
 
 export const certificates = [
-  {name:'Programming in Java (NPTEL Elite)',issuer:'NPTEL · IIT Kharagpur',date:'Jan–Apr 2026',cat:'Programming & DSA',image:previewUrl('NPTEL CERTIFICATE(Programming with Java).jpg'),link:certUrl('NPTEL CERTIFICATE(Programming with Java).pdf')},
-  {name:'The Joy of Computing Using Python (NPTEL Elite)',issuer:'NPTEL · IIT Madras',date:'Jul–Oct 2026',cat:'Programming & DSA',image:previewUrl('NPTEL CERTIFICATE(JOY OF COMPUTING USING PYTHON).jpg'),link:certUrl('NPTEL CERTIFICATE(JOY OF COMPUTING USING PYTHON).pdf')},
+  {name:'Programming in Java (NPTEL Elite · 90%)',issuer:'NPTEL · IIT Kharagpur',date:'Jan–Apr 2026',cat:'Programming & DSA',image:previewUrl('NPTEL CERTIFICATE(Programming with Java).jpg'),link:certUrl('NPTEL CERTIFICATE(Programming with Java).pdf')},
+  {name:'The Joy of Computing Using Python (NPTEL Elite · 70%)',issuer:'NPTEL · IIT Madras',date:'Jul–Oct 2026',cat:'Programming & DSA',image:previewUrl('NPTEL CERTIFICATE(JOY OF COMPUTING USING PYTHON).jpg'),link:certUrl('NPTEL CERTIFICATE(JOY OF COMPUTING USING PYTHON).pdf')},
   {name:'AI Data Engineer Certificate Programme',issuer:'Reliance Foundation Skilling Academy',date:'Mar 2026',cat:'AI & Data Science',image:previewUrl('AI Data Engineer Certificate.jpg'),link:certUrl('AI Data Engineer Certificate.pdf')},
   {name:'Mathematical Biostatistics Boot Camp 1',issuer:'Johns Hopkins University · Coursera',date:'Mar 2026',cat:'AI & Data Science',image:previewUrl('SDS Certificate.jpg'),link:certUrl('SDS Certificate.pdf')},
   {name:'Azure AI Fundamentals: Azure Machine Learning Fundamentals',issuer:'Infosys Springboard',date:'Mar 2026',cat:'AI & Data Science',image:previewUrl('Azure AI Fundamentals Azure Machine Learning Fundamentals.jpg'),link:certUrl('Azure AI Fundamentals Azure Machine Learning Fundamentals.pdf')},
@@ -54,11 +52,28 @@ export const certificates = [
   {name:'Node JS',issuer:'Unstop',date:'Course Completion',cat:'Web Development',image:previewUrl('Node Js with AI.jpg'),link:certUrl('Node Js with AI.pdf')},
   {name:'Blockchain & Hyperledger Fabric: An Overview of Blockchain Technology',issuer:'Infosys Springboard',date:'Aug 2026',cat:'Blockchain',image:previewUrl('BCT IA-1 Completion Certificate.jpg'),link:certUrl('BCT IA-1 Completion Certificate.pdf')},
   {name:'Crypto Fundamentals',issuer:'Blocly',date:'Oct 2026',cat:'Blockchain',image:previewUrl('BCT IA-2.jpg'),link:certUrl('BCT IA-2.pdf')},
-  {name:"Large Language Model Workshop (ZEPHORIA'26)",issuer:'Vel Tech High Tech Engineering College',date:'Oct 2026',cat:'Workshops & Visits',image:previewUrl('Zephoria Participation Certificate LLM workshops.jpg'),link:certUrl('Zephoria Participation Certificate LLM workshops.pdf')},
-  {name:'1-Day In-Person Generative AI Workshop',issuer:'Gemicates Labs · IITM Research Park',date:'Sep 2026',cat:'Workshops & Visits',image:previewUrl('Gem Labs @ IIT Madras Research Park.jpg'),link:certUrl('Gem Labs @ IIT Madras Research Park.pdf')},
-  {name:'Industrial Visit — 8Queens Software Technologies',issuer:'8Queens Software Technologies Pvt. Ltd.',date:'Mar 2026',cat:'Workshops & Visits',image:previewUrl('IV on 8Queens Software Technologies Mandaveli.jpg'),link:certUrl('IV on 8Queens Software Technologies Mandaveli.pdf')},
-  {name:'Industrial Visit — Retech Lasers',issuer:'Retech Lasers Private Limited',date:'Mar 2025',cat:'Workshops & Visits',image:previewUrl('Tarun.S INDUSTRIAL VISIT(RETECH LASERS).jpg'),link:certUrl('Tarun.S INDUSTRIAL VISIT(RETECH LASERS).jpeg')},
+  {name:"Large Language Model Workshop (ZEPHORIA'26)",issuer:'Vel Tech High Tech Engineering College',date:'8–9 Oct 2026',cat:'Workshops & Visits',image:previewUrl('Zephoria Participation Certificate LLM workshops.jpg'),link:certUrl('Zephoria Participation Certificate LLM workshops.pdf')},
+  {name:'1-Day In-Person Generative AI Workshop',issuer:'Gemicates Labs · IITM Research Park',date:'16 Sep 2026',cat:'Workshops & Visits',image:previewUrl('Gem Labs @ IIT Madras Research Park.jpg'),link:certUrl('Gem Labs @ IIT Madras Research Park.pdf')},
+  {name:'Industrial Visit — 8Queens Software Technologies',issuer:'8Queens Software Technologies Pvt. Ltd.',date:'2 Mar 2026',cat:'Workshops & Visits',image:previewUrl('IV on 8Queens Software Technologies Mandaveli.jpg'),link:certUrl('IV on 8Queens Software Technologies Mandaveli.pdf')},
+  {name:'Industrial Visit — Retech Lasers',issuer:'Retech Lasers Private Limited',date:'7 Mar 2025',cat:'Workshops & Visits',image:previewUrl('Tarun.S INDUSTRIAL VISIT(RETECH LASERS).jpg'),link:certUrl('Tarun.S INDUSTRIAL VISIT(RETECH LASERS).jpeg')},
 ];
-export const awards = [{title:'Academic recognition',detail:'Placeholder for a verified academic award.'},{title:'Hackathon recognition',detail:'Placeholder for a verified competition result.'}];
-export const timeline = [{year:'Date pending',title:'B.Tech AI & DS',body:student.college},{year:'Date pending',title:'First technical project',body:'Example milestone — replace with actual experience.'},{year:'Date pending',title:'Internship / training',body:'Add verified work or training experience here.'}];
-export const events = [{title:'Technical workshop',detail:'Example event — add actual organizer and date.'},{title:'College hackathon',detail:'Example event — add actual participation details.'}];
+
+// Recognition here refers to course results, not competition prizes.
+export const awards = [
+  {title:'NPTEL Elite · Programming in Java',detail:'90% consolidated score · IIT Kharagpur · Jan–Apr 2026.'},
+  {title:'NPTEL Elite · The Joy of Computing Using Python',detail:'70% consolidated score · IIT Madras · Jul–Oct 2026.'},
+];
+export const timeline = [
+  {year:'Present · Expected 2028',title:'B.Tech AI & DS',body:student.college+' · Semester 5'},
+  {year:'Oct 2026',title:'NPTEL Python certification and LLM workshop',body:'Completed The Joy of Computing Using Python with 70% and participated in the ZEPHORIA’26 Large Language Model Workshop.'},
+  {year:'Sep 2026',title:'Generative AI workshop',body:'Participated in a one-day in-person workshop conducted by Gemicates Labs at IITM Research Park.'},
+  {year:'Jan–Apr 2026',title:'NPTEL Programming in Java',body:'Completed the 12-week IIT Kharagpur course with a consolidated score of 90%.'},
+  {year:'2 Mar 2026',title:'Industrial visit — 8Queens Software Technologies',body:'Attended a one-day industrial visit.'},
+  {year:'7 Mar 2025',title:'Industrial visit — Retech Lasers',body:'Visited the company to observe engineering processes and interact with its technical team.'},
+];
+export const events = [
+  {title:'ZEPHORIA’26 Large Language Model Workshop',detail:'Certificate of participation · Vel Tech High Tech Engineering College · 8–9 October 2026.'},
+  {title:'Generative AI Workshop — Gemicates Labs',detail:'One-day in-person workshop at IITM Research Park · 16 September 2026.'},
+  {title:'8Queens Software Technologies',detail:'Industrial visit · 2 March 2026.'},
+  {title:'Retech Lasers',detail:'Industrial visit · 7 March 2025.'},
+];
